@@ -23,6 +23,7 @@
 #include <common/utils.hpp>
 
 #include "achievement.hpp"
+#include "adelays.hpp"
 #include "battle.hpp"
 #include "buyingstore.hpp"
 #include "channel.hpp"
@@ -11141,6 +11142,44 @@ ACMD_FUNC(checkquest){
 	return 0;
 }
 
+#ifdef ADELAYS
+ACMD_FUNC(adelays)
+{
+	nullpo_retr(-1, sd);
+	if (!adelays_is_enabled())
+		clif_displaymessage(fd, "Adelays is not currently activated.");
+	else {
+		snprintf(atcmd_output, sizeof(atcmd_output), "This server is using Adelays V%.2f. You are protected against Nodelay Users & Speedhacks.", adelays_getVersion());
+		clif_displaymessage(fd, atcmd_output);
+	}
+	if (pc_get_group_level(sd) > 10) {
+		sd->adelays_state.adelays_showinfo = !sd->adelays_state.adelays_showinfo;
+		clif_displaymessage(fd, sd->adelays_state.adelays_showinfo ? "Show Adelays Infos." : "Do Not Show Adelays Infos.");
+	}
+	return 0;
+}
+ACMD_FUNC(adelayslog)
+{
+	nullpo_retr(-1, sd);
+	sd->adelays_state.adelays_log = !sd->adelays_state.adelays_log;
+	if (pc_get_group_level(sd) > 10)
+		clif_displaymessage(fd, sd->adelays_state.adelays_log ? "Adelays Log Activated." : "Adelays Log deactivated.");
+	return 0;
+}
+ACMD_FUNC(adelaysreload)
+{
+	nullpo_retr(-1, sd);
+	if (pc_get_group_level(sd) < 99) {
+		clif_displaymessage(fd, "You do not have permission to reload Adelays.");
+		return -1;
+	}
+	adelays_battle_config_read();
+	adelays_read_db();
+	clif_displaymessage(fd, "Adelays files have been reloaded.");
+	return 0;
+}
+#endif
+
 /**
  * Opens the refineUI
  * Usage: @refineui
@@ -12014,6 +12053,9 @@ void atcommand_basecommands(void) {
 		ACMD_DEF(erasequest),
 		ACMD_DEF(completequest),
 		ACMD_DEF(checkquest),
+		ACMD_DEF(adelays),
+		ACMD_DEF(adelayslog),
+		ACMD_DEF(adelaysreload),
 		ACMD_DEF(refineui),
 		ACMD_DEFR(stylist, ATCMD_NOCONSOLE|ATCMD_NOAUTOTRADE),
 		ACMD_DEF(addfame),
