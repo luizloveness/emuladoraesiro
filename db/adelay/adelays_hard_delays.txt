@@ -1,0 +1,5 @@
+//SKILL_NAME, DELAY_AT_150, DELAY_AT_190, chaincount, type=double / general
+
+AS_SONICBLOW,2800,2000,2,1
+CG_ARROWVULCAN,2800,2000,2,1
+ 
