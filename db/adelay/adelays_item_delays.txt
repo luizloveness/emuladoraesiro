@@ -1,0 +1,161 @@
+//Wing_Of_Butterfly Butterfly Wing
+605,1
+//Anodyne Anodyne
+606,1
+//Aloebera Aloevera
+610,1
+//Leaf_Of_Yggdrasil Yggdrasil Leaf
+611,1
+//Spectacles Magnifier
+686,1
+//Earth_Scroll_1_3 Level 3 Earth Spike
+687,1
+//Earth_Scroll_1_5 Level 5 Earth Spike
+688,1
+//Cold_Scroll_1_3 Level 3 Cold Bolt
+689,1
+//Cold_Scroll_1_5 Level 5 Cold Bolt
+690,1
+//Fire_Scroll_1_3 Level 3 Fire Bolt
+691,1
+//Fire_Scroll_1_5 Level 5 Fire Bolt
+692,1
+//Wind_Scroll_1_3 Level 3 Lightening Bolt
+693,1
+//Wind_Scroll_1_5 Level 5 Lightening Bolt
+694,1
+//Ghost_Scroll_1_3 Level 3 Soul Strike
+695,1
+//Ghost_Scroll_1_5 Level 5 Soul Strike
+696,1
+//Fire_Scroll_2_1 Level 1 Fire Ball
+697,1
+//Fire_Scroll_2_5 Level 5 Fire Ball
+698,1
+//Fire_Scroll_3_1 Level 1 Fire Wall
+699,1
+//Fire_Scroll_3_5 Level 5 Fire Wall
+700,1
+//Cold_Scroll_2_1 Level 1 Frost Diver
+12000,1
+//Cold_Scroll_2_5 Level 5 Frost Diver
+12001,1
+//Holy_Scroll_1_3 Level 3 Heal
+12002,1
+//Holy_Scroll_1_5 Level 5 Heal
+12003,1
+//Holy_Scroll_2_1 Level 1 Teleport
+12019,1
+//Holy_Egg Holy Egg
+12020,1
+//Water_Of_Darkness Cursed Water
+12029,1
+//Gloomy_Box Box of Gloom
+12032,1
+//Box_Of_Storm Box of Storms
+12114,1
+//Elemental_Fire Fire Elemental Converter
+12115,1
+//Elemental_Water Water Elemental Converter
+12116,1
+//Elemental_Earth Earth Elemental Converter
+12117,1
+//Elemental_Wind Wind Elemental Converter
+12200,1
+//Event_Cake X-mas Cake
+12236,1
+//Choco_Tart Chocolate Tart
+12311,1
+//Large_Spray_Of_Flowers Huge Spray Of Flowers
+//12323,1
+//N_Fly_Wing Novice Fly Wing
+12324,1
+//N_Butterfly_Wing Novice Butterfly Wing
+12325,1
+//N_Magnifier Novice Magnifier
+12347,1
+//Acorn_Jelly Acorn Jelly
+12350,1
+//Angeling_Potion Angeling Potion
+12351,1
+//Shout_Megaphone Scream Megaphone
+12376,1
+//Mysterious_Can2 Mysterious Can2
+12377,1
+//Mysterious_PET_Bottle2 Mysterious PET Bottle2
+12384,1
+//Rainbow_Ruby_Water Rainbow Ruby
+12385,1
+//Rainbow_Ruby_Fire Rainbow Ruby
+12386,1
+//Rainbow_Ruby_Wind Rainbow Ruby
+12387,1
+//Rainbow_Ruby_Earth Rainbow Ruby
+12388,1
+//Runstone_Crush Rhydo Runestone For Apprentice
+12389,1
+//Runstone_Storm Pertz Runestone For Apprentice
+12390,1
+//Runstone_Millennium Verkana Runestone For Apprentice
+12396,1
+//Fools_Day_Box Gift Box?
+12397,1
+//Fools_Day_Box2 Gift Box?
+12706,1
+//Lucky_Cookie01 Lucky Cookie
+12707,1
+//Lucky_Cookie02 Lucky Cookie
+12708,1
+//Lucky_Cookie03 Lucky Cookie
+12725,1
+//Runstone_Nosiege Nauthiz Rune
+12726,1
+//Runstone_Rhydo Raido Rune
+12727,1
+//Runstone_Verkana Berkana Rune
+12728,1
+//Runstone_Isia Isa Rune
+12729,1
+//Runstone_Asir Othila Rune
+12730,1
+//Runstone_Urj Uruz Rune
+12731,1
+//Runstone_Turisus Thurisaz Rune
+12732,1
+//Runstone_Pertz Wyrd Rune
+12733,1
+//Runstone_Hagalas Hagalaz Rune
+12755,1
+//Traditional_Firecrack Chinese Fireworks
+12928,1
+//J_Aspersio_5_Scroll Sacred Scroll
+12968,1
+//Emergency_Scroll1 Emergency Level 1 Scroll
+12969,1
+//Emergency_Scroll2 Emergency Level 2 Scroll
+12970,1
+//Emergency_Scroll3 Emergency Level 3 Scroll
+14512,1
+//Meteor_10_Scroll Meteor Storm Scroll
+14513,1
+//Storm_10_Scroll Storm Gust Scroll
+14514,1
+//Vermilion_10_Scroll Lord of Vermilion Scroll
+14515,1
+//Lex_Aeterna_Scroll Lex Aeterna Scroll
+14516,1
+//Magnificat_5_Scroll Magnificat Scroll
+14529,1
+//Greed_Scroll Greed Scroll
+14587,1
+//Repair_Scroll_ Equipment Repair Spell Book
+14588,1
+//Pty_Blessing_Scroll Party Blessing 10 Scroll
+14589,1
+//Pty_Inc_Agi_Scroll Party Increase Agi 10 Scroll
+14590,1
+//Pty_Assumptio_Scroll Party Assumptio 5 Scroll
+14593,1
+//Magic_Power_Scroll Mystical Amplification Scroll
+14594,1
+//Quagmire_Scroll Quagmire Scroll
