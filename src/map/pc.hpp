@@ -26,6 +26,7 @@
 #include "status.hpp" // unit_data
 #include "unit.hpp" // unit_data
 #include "vending.hpp" // struct s_vending
+#include "adelays.hpp"
 
 enum AtCommandType : uint8;
 enum e_instance_mode : uint8;
@@ -946,6 +947,10 @@ public:
 		uint16 level;
 		int32 target;
 	} skill_keep_using;
+
+#ifdef ADELAYS
+	struct Adelays_State adelays_state;
+#endif
 
 	struct {
 		std::shared_ptr<s_captcha_data> cd;
